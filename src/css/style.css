@@ -1,0 +1,37 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  font-size: 62.5%;
+
+  --bg-primary-background: #F2F2F2;
+  --bg-secundary-background: #E0E0E0;
+  --ct-primary: #333333;
+  --ct-secundary: #666666;
+  --emphasys-blue: #4A90E2;
+  --emphasys-green: #5cb85c;
+  --border-color: #e5e7eb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 1.6rem;
+  background: var(--bg-secundary-background);
+  color: var(--ct-primary);
+}
+
+button {
+  transition: all 200ms ease-out;
+  font-family: inherit;
+}
